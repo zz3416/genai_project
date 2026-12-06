@@ -1,9 +1,6 @@
 # JobFit — which entry-level jobs should I apply to?
 
-JobFit is an API (plus a small web demo) that takes a student's resume and recommends **career directions**
-based on requirement patterns in ~8,000 historical entry-level Finance / Accounting / IT / Consulting / Analyst
-postings. Similar titles are grouped into career paths, with common strengths, skill gaps, and representative
-historical examples. Every score is **transparent**, **repeatable**, and computed at scale.
+JobFit is an API (plus a small web demo) that takes a student's resume and recommends career directions based on requirement patterns in ~8,000 historical entry-level Finance / Accounting / IT / Consulting / Analyst postings. Similar titles are grouped into career paths, with common strengths, skill gaps, and representative historical examples. Every score is transparent, repeatable, and computed at scale.
 
 > **Dataset scope:** the included LinkedIn postings are a historical 2023–2024 evaluation dataset. Individual
 > posting links may be closed and are evidence for the recommendation, not current openings. A production version
