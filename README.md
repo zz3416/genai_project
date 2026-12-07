@@ -11,8 +11,6 @@ historical examples. Every score is **transparent**, **repeatable**, and compute
 
 > The score measures *requirement coverage*, not the probability of getting an interview.
 
-![demo](docs/figures/demo_results.png)
-
 ## How it works
 
 ```
@@ -119,14 +117,13 @@ python scripts/calibrate.py                   # similarity thresholds -> eval/ca
 
 ```bash
 python eval/evaluate.py                       # ranking, paraphrase, counterfactual, stability -> eval/results/
-python eval/make_figures.py                   # docs/figures/*.png
 GEMINI_API_KEY=... LLM_RPM=14 python eval/llm_baseline.py     # plain-LLM baseline (variance, latency, agreement)
 GEMINI_API_KEY=... LLM_RPM=14 python eval/llm_extraction.py   # LLM vs rule extraction + explanation faithfulness
 python eval/career_paths.py                   # career-path recommendations vs popular-paths baseline
 python -m pytest -q                           # 29 unit + integration tests
 ```
 
-Headline results (details in `docs/JobFit_Final_Report.pdf`):
+Headline results:
 
 | | |
 |---|---|
@@ -159,5 +156,6 @@ scripts/        data download / preparation, index build, calibration, model dow
 eval/           evaluation scripts, paraphrase benchmark, results/*.json
 tests/          pytest suite (unit + API integration)
 data/processed/ 8,000 postings, 586 evaluation resumes, pre-built index
-docs/           final report, slides, figures
 ```
+
+The written report and presentation are submitted separately and are not stored in this code repository.
